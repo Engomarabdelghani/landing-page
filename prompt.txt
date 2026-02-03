@@ -1,0 +1,41 @@
+You are a professional React developer. Your task is to create a **single-page scroll-animated landing page** that meets the following specifications:
+
+**Project Requirements:**
+- Only one landing page (no routing or multiple pages)
+- Vertical scroll-based layout with multiple content sections
+- Smooth, visually engaging scrolling experience
+- Responsive design for desktop and mobile
+- Do not copy the reference site design or content; create your own unique visuals and layout
+
+**Animation & Interaction:**
+- Scroll-triggered animations for elements entering the viewport, such as:
+  - Slide in from left/right
+  - Fade in
+  - Smooth scaling or transform
+- Parallax effect for backgrounds, images, or layered elements moving at different speeds during scroll
+- Animations must feel smooth, controlled, intentional, and should not replay unnecessarily
+- Use animation libraries such as:
+  - Framer Motion
+  - GSAP + ScrollTrigger
+  - Intersection Observer API
+
+**Technical Requirements:**
+- Use **React** with clean component structure
+- Maintain **React best practices**, readable and structured code
+- Ensure **performance** and smooth scrolling
+
+**Deliverables:**
+1. Full GitHub repository with clean, production-ready code
+2. Optional: live deployed link on Vercel or Netlify
+
+**Reference for Inspiration (scroll behaviour, motion quality, parallax interaction only):**
+- https://graffico.it/
+
+**Additional Notes:**
+- Do not copy any images or content; create your own assets
+- Ensure that the page feels professional, polished, and modern
+
+**Output expected from AI Agent:**
+- Complete React project code (components, CSS, animations)
+- Instructions on how to run and deploy
+- Any additional notes on custom animations or design choices
